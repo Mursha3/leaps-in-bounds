@@ -66,4 +66,4 @@ notes: >-
   Found by a search on Kaggle GPUs that starts from Goethals-Seidel Hadamard matrices of order 52 with
   a rank-one 3 x 3 corner (the doubly 3-normalized setting of Brent, Orrick, Osborn and Zimmermann),
   borders them to order 53 and then makes greedy sign changes; described in the note at https://doi.org/10.5281/zenodo.25624837.
-  The search program and this certificate were written by Claude Code (Claude Opus 5.5).
+  The search program and this certificate were written with an AI coding agent.
